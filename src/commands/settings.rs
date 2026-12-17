@@ -207,15 +207,15 @@ fn render_navigation(page: usize, total: usize, able_to_return: bool) -> ActionR
         )
         .component(
             ButtonBuilder::new(ButtonStyle::Secondary)
-                .custom_id("$>>")
-                .label(">>")
+                .custom_id("$>")
+                .label(">")
                 .disabled(disable_right)
                 .build(),
         )
         .component(
             ButtonBuilder::new(ButtonStyle::Secondary)
-                .custom_id("$>")
-                .label(">")
+                .custom_id("$>>")
+                .label(">>")
                 .disabled(disable_right_double)
                 .build(),
         )
